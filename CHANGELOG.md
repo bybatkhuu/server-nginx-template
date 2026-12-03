@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.7.1-261203 (2026-12-03)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.7.1-261203 -->
+
+## What's Changed
+### 🐛 Fixes
+* fix: update base image to ubuntu 26.04 and bump NGINX version to 1.30… by @bybatkhuu in https://github.com/bybatkhuu/server-nginx-template/pull/50
+
+
+**Full Changelog**: https://github.com/bybatkhuu/server-nginx-template/compare/v3.7.0-261203...v3.7.1-261203
+
 ## v3.7.0-261203 (2026-12-03)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.7.0-261203 -->
