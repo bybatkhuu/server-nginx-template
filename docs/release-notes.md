@@ -6,6 +6,19 @@ hide:
 
 # 📌 Release Notes
 
+## v3.7.0-261203 (2026-12-03)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.7.0-261203 -->
+
+## What's Changed
+### ✨ Features
+* Enable X-Scheme and X-Original-URI headers in proxy config and add SSE config by @bybatkhuu in https://github.com/bybatkhuu/server-nginx-template/pull/49
+### 🐛 Fixes
+* chore(deps): bump https://github.com/igorshubovych/markdownlint-cli from v0.50.0 to 0.50.1 by @dependabot[bot] in https://github.com/bybatkhuu/server-nginx-template/pull/48
+
+
+**Full Changelog**: https://github.com/bybatkhuu/server-nginx-template/compare/v3.6.1-261120...v3.7.0-261203
+
 ## v3.6.1-261120 (2026-11-21)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.6.1-261120 -->
