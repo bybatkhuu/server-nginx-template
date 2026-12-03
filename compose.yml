@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: bybatkhuu/nginx:3.6.1-261120
+    image: bybatkhuu/nginx:3.7.0-261203
     build:
       context: .
     restart: always
