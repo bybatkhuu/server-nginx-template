@@ -39,8 +39,8 @@ jobs:
       id-token: write
     with:
       output: image
-      push: true
       platforms: linux/amd64,linux/arm64
+      push: true
       cache: true
       cache-mode: max
       meta-images: ${{ vars.DOCKERHUB_USERNAME }}/nginx
