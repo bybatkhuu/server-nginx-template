@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.7.2-261207 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.7.2-261207 -->
+
+## What's Changed
+### 🐛 Fixes
+* Improve security settings and unify timeout configurations by @bybatkhuu in https://github.com/bybatkhuu/server-nginx-template/pull/51
+
+
+**Full Changelog**: https://github.com/bybatkhuu/server-nginx-template/compare/v3.7.1-261203...v3.7.2-261207
+
 ## v3.7.1-261203 (2026-12-03)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.7.1-261203 -->
