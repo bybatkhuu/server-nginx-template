@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.7.3-261215 (2026-12-15)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.7.3-261215 -->
+
+
+
+**Full Changelog**: https://github.com/humblebeeai/server-nginx-template/compare/v3.7.2-261207...v3.7.3-261215
+
 ## v3.7.2-261207 (2026-12-07)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.7.2-261207 -->
