@@ -74,7 +74,7 @@ _https_lets()
 	fi
 
 	# shellcheck disable=SC2046
-	while [ $(find "${NGINX_SSL_DIR}/live" -name "*.pem" | wc -l) -le 3 ]; do
+	while [ $(find "${NGINX_SSL_DIR}/live" -name "*.pem" | wc -l) -le 2 ]; do
 		echo "[INFO]: Waiting for certbot to obtain SSL/TLS files..."
 		sleep 3
 	done
