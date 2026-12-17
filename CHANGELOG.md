@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.7.4-261217 (2026-12-17)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.7.4-261217 -->
+
+## What's Changed
+### 🐛 Fixes
+* fix: update NGINX version to 1.30.9 in Dockerfile by @bybatkhuu in https://github.com/bybatkhuu/server-nginx-template/pull/52
+
+
+**Full Changelog**: https://github.com/bybatkhuu/server-nginx-template/compare/v3.7.3-261215...v3.7.4-261217
+
 ## v3.7.3-261215 (2026-12-15)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.7.3-261215 -->
