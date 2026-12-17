@@ -1,10 +1,6 @@
 # NGINX template
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/bybatkhuu/server-nginx-template/2.build-publish.yml?logo=GitHub)](https://github.com/bybatkhuu/server-nginx-template/actions/workflows/2.build-publish.yml)
-[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/bybatkhuu/server-nginx-template?logo=GitHub)](https://github.com/bybatkhuu/server-nginx-template/releases)
-[![Docker Image Version](https://img.shields.io/docker/v/bybatkhuu/nginx?sort=semver&logo=docker)](https://hub.docker.com/r/bybatkhuu/nginx/tags)
-[![Docker Image Size](https://img.shields.io/docker/image-size/bybatkhuu/nginx?sort=semver&logo=docker)](https://hub.docker.com/r/bybatkhuu/nginx/tags)
 
 This is a NGINX template docker image that can be used as a web server, reverse proxy, load balancer and HTTP cache.
 
@@ -31,7 +27,6 @@ This is a NGINX template docker image that can be used as a web server, reverse 
 
 - Prepare **server/PC** to run
 - Install [**docker** and **docker compose**](https://docs.docker.com/engine/install)
-    - Docker image: [**bybatkhuu/nginx**](https://hub.docker.com/r/bybatkhuu/nginx)
 
 For **DEVELOPMENT**:
 
@@ -45,14 +40,14 @@ mkdir -pv ~/workspaces/projects
 cd ~/workspaces/projects
 
 # HTTPS:
-git clone https://github.com/bybatkhuu/server-nginx-template.git
+git clone https://github.com/[OWNER]/server-nginx-template.git
 # Or SSH (development):
-git clone git@github.com:bybatkhuu/server-nginx-template.git
+git clone git@github.com:[OWNER]/server-nginx-template.git
 
 cd server-nginx-template
 ```
 
-Alternatively, download the source from the [**releases**](https://github.com/bybatkhuu/server-nginx-template/releases) page and extract it into your projects directory.
+Alternatively, download the source from the [**releases**](https://github.com/[OWNER]/server-nginx-template/releases) page and extract it into your projects directory.
 
 ### 3. 🛠 Configure the environment
 
