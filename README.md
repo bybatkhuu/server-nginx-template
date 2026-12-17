@@ -47,7 +47,7 @@ git clone git@github.com:[OWNER]/server-nginx-template.git
 cd server-nginx-template
 ```
 
-Alternatively, download the source from the [**releases**](https://github.com/[OWNER]/server-nginx-template/releases) page and extract it into your projects directory.
+Alternatively, download the source from the [**releases**](../../../server-nginx-template/releases) page and extract it into your projects directory.
 
 ### 3. 🛠 Configure the environment
 
