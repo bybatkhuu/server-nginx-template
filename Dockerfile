@@ -4,7 +4,7 @@
 ARG BASE_IMAGE=ubuntu:26.04
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG NGINX_VERSION=1.30.8
+ARG NGINX_VERSION=1.30.9
 
 
 # Here is the builder image
