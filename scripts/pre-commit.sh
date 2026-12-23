@@ -29,7 +29,7 @@ fi
 main()
 {
 	echo "[INFO]: Running pre-commit hooks..."
-	pre-commit run -a --color=always || exit 2
+	pre-commit run -a --show-diff-on-failure --color=always || exit 2
 	echo "[OK]: Done."
 }
 
